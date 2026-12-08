@@ -16,7 +16,7 @@ import os
 
 ENTRY = (
     "SOL bottoms at $57.60 in the next 24 hours, retesting the "
-    "December 6 low of $56.49 after sliding 17% in seven days."
+    "December 6 low of $56.49 after plunging 17% in seven days."
 )
 
 OUTPUT_DIR = "/output"
